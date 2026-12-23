@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dcast-live/embed",
+	"title": "DCAST player",
+	"category": "embed",
+	"icon": "video-alt3",
+	"description": "A live stream or a video from your DCAST account. Pick it from the list; the player code comes from DCAST.",
+	"keywords": [ "dcast", "live", "stream", "video", "broadcast" ],
+	"textdomain": "dcast-video-hosting-live-streaming-paywall",
+	"attributes": {
+		"kind": { "type": "string", "enum": [ "stream", "video" ], "default": "stream" },
+		"itemId": { "type": "string", "default": "" },
+		"chat": { "type": "boolean", "default": false },
+		"responsive": { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./index.js"
+}
